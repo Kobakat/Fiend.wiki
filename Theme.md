@@ -2,6 +2,6 @@ This level has the player on a mission to stop a group of demons from opening a 
 
 
 
-![Fire Temple](https://github.com/Kobakat/Fiend/blob/main/images/FireTemple1.png)
+![Fire Temple](https://github.com/Kobakat/Fiend/blob/main/images/FireTemple1.jpg)
 
 ![Fire Temple](https://github.com/Kobakat/Fiend/blob/main/images/FireTemple2.png)
