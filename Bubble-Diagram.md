@@ -1,0 +1,1 @@
+![Bubble Diagram](https://github.com/Kobakat/Fiend/blob/main/images/Bubble.png)
