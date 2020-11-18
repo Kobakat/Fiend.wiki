@@ -5,3 +5,5 @@
 [Areas](https://github.com/Kobakat/Fiend/wiki/Areas)
 
 [Bubble Diagram](https://github.com/Kobakat/Fiend/wiki/Bubble-Diagram)
+
+[Topdown and Walkthrough](https://github.com/Kobakat/Fiend/wiki/Topdown-and-Walkthrough)
