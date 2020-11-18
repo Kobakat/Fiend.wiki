@@ -22,7 +22,7 @@ The docks home to Charon, the ferryman into the underworld
 
 A dungeon designed to torment the wicked
 
-![Tartarus](https://github.com/Kobakat/Fiend/blob/main/images/TartarusWalk.png)
+![Tartarus](https://github.com/Kobakat/Fiend/blob/main/images/TarWalk.png)
 
 ## Critical Path
 
