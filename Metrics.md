@@ -29,7 +29,7 @@ A range between **24 and 32 Quake units tall** serves as a natural jump height
 Assuming there is no height change from end to end of the jump, an easy jump should be no more than **112 Quake Units**
 
 **Hard Jump Forward**
-Assuming there is no height change from end to end of the jump, an easy jump should be no more than **136 Quake Units**
+Assuming there is no height change from end to end of the jump, a hard jump should be no more than **136 Quake Units**
 
 **Stair Step Height**
 Each stair step should remain between **4 and 8 Quake Units tall**
