@@ -9,3 +9,5 @@
 [Topdown and Walkthrough](https://github.com/Kobakat/Fiend/wiki/Topdown-and-Walkthrough)
 
 [Metrics](https://github.com/Kobakat/Fiend/wiki/Metrics)
+
+[Greybox](https://github.com/Kobakat/Fiend/wiki/Greybox)
