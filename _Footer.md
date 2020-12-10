@@ -11,3 +11,5 @@
 [Metrics](https://github.com/Kobakat/Fiend/wiki/Metrics)
 
 [Greybox](https://github.com/Kobakat/Fiend/wiki/Greybox)
+
+[Gameplay](https://github.com/Kobakat/Fiend/wiki/Gameplay)
