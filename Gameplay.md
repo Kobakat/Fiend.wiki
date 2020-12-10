@@ -1,6 +1,6 @@
 With the Greybox done, its time to move onto adding gameplay elements. In this section I use my level geometry to create encounters and an exciting experience. You can view a video that offers a visual and narrated walkthrough of the gameplay elements below
 
-[![Gameplay](https://github.com/Kobakat/Fiend/blob/main/images/Gameplay.png)](https://www.youtube.com/watch?v=hx_Z5nCvowg)
+[![Gameplay](https://github.com/Kobakat/Fiend/blob/main/images/Gameplay.png)](https://www.youtube.com/watch?v=pUaO1kIrtpQ)
 
 A couple of important design concepts implemented
 
