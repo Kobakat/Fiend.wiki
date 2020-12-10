@@ -1,4 +1,4 @@
-Now that the general gameplay has been implemented, its time to playtest. Playtesting is a crucial step in highlighting key issues a level has and is where the benefits of greyboxing come into play. Through playtests we can notice issues players who are seeing the level for the first time have and iterate the level design to correct issues. Because the level geometry and gameplay is all roughly sketched out we can quickly change the design without wasting time on redoing texturing or lighting.
+Now that the general gameplay has been implemented, its time to playtest. Playtesting is a crucial step in highlighting key issues a level has and is where the benefits of greyboxing come into play. Through playtests, we can notice issues players have during their first playthrough. Using their feedback we can iterate the level design to correct these issues. Because the level geometry and gameplay is all roughly sketched out we can quickly change the design without wasting time on redoing texturing or lighting.
 
 ## Playtest 1 (12-10-2020)
 
