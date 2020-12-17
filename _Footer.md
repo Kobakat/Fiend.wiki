@@ -15,3 +15,5 @@
 [Gameplay](https://github.com/Kobakat/Fiend/wiki/Gameplay)
 
 [Playtesting](https://github.com/Kobakat/Fiend/wiki/Playtesting)
+
+[Lighting & Textures](https://github.com/Kobakat/Fiend/wiki/Lighting-And-Textures)
