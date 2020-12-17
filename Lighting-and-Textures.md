@@ -12,4 +12,4 @@ Deep in the underworld lies Tartarus, a primordial entity where the wicked are s
 
 ![Tartarus](https://github.com/Kobakat/Fiend/blob/main/images/TLTwo.png)
 
-This concludes the process journal for the development of my Singleplayer Quake level Fiend. I greatly appreciate your time and if you have any inquires or just want to chat about games feel free to shoot me an email at bklienau@gmail.com.
+With texturing and lighting complete its time to move onto a second round of playtests now that all the visuals are in place. Here's a quick link to the playtesting page to see the results: [Playtesting](https://github.com/Kobakat/Fiend/wiki/Playtesting)
