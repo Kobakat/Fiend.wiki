@@ -17,3 +17,5 @@
 [Playtesting](https://github.com/Kobakat/Fiend/wiki/Playtesting)
 
 [Lighting & Textures](https://github.com/Kobakat/Fiend/wiki/Lighting-And-Textures)
+
+[Final Video Walkthrough](https://github.com/Kobakat/Fiend/wiki/Final-Map-Walkthrough-Video)
